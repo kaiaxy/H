@@ -1,0 +1,7 @@
+MiniBattleRoyale/
+│
+├── index.html        ← Full game code
+├── assets/
+│   ├── player.png    ← Green square placeholder
+│   ├── bot.png       ← Red square placeholder
+│   └── bullet.png    ← Bullet image
